@@ -17,7 +17,12 @@ Resources:
 * http://guides.rubyonrails.org/active_record_querying.html#joining-tables
 * http://www.postgresqltutorial.com/postgresql-left-join/
 
+
+## Additional Resources:
+* How Ello did it: http://mikepackdev.com/blog_posts/40-5-early-lessons-from-rapid-high-availability-scaling-with-rails
+
 ***
+
 
 
 **Footnotes:**
