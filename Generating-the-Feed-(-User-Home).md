@@ -20,6 +20,7 @@ Resources:
 
 ## Additional Resources:
 * How Ello did it: http://mikepackdev.com/blog_posts/40-5-early-lessons-from-rapid-high-availability-scaling-with-rails
+* [Write-based fan-out (push) vs read-based fan-out (pull): Comparing Twitter and Facebook](http://rubanm.tumblr.com/post/59561467766/write-based-fan-out-vs-read-based-fan-out)
 
 ***
 
