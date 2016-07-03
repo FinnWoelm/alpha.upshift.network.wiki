@@ -2,18 +2,27 @@
 
 I am doing a 154 day sprint. Each day, I will take at least one step towards the development of Upshift.Network. This page will be used to keep track
 
-###### Day 4 // June 4th, 2016
+###### Day 6 // Wed, June 6th, 2016
 + 
 
-###### Day 3 // June 3rd, 2016
+###### Day 5 // Tue, June 5th, 2016
 + 
 
-###### Day 2 // June 2nd, 2016
+###### Day 4 // Mon, June 4th, 2016
++ 
+
+###### Day 3 // Sun, June 3rd, 2016
++ Continued on user profiles
+  + Determined and implemented username specs. See: https://github.com/UpshiftNetwork/upshift.network/wiki/Model%3A-User#attributes
++ Decided on [MaterializeCSS](http://materializecss.com/) as the SCSS framework.
++ Started outlining v1.0.0 specs. See: https://github.com/UpshiftNetwork/upshift.network/wiki/Feature-Spec:-v1.0.0
+
+###### Day 2 // Sat, June 2nd, 2016
 + Sketched out controllers and models for v1.0.0
 + Researched write-based fan-out (push) vs read-based fan-out (pull): See <https://github.com/UpshiftNetwork/upshift.network/wiki/Generating-the-Feed-(-User-Home)>
 + Upgraded to Rails 5.0
 + Added login & session functionality
 + Started on user profiles
 
-###### Day 1 // June 1st, 2016
+###### Day 1 // Fri, June 1st, 2016
 + Added Travis CI automatic code testing
