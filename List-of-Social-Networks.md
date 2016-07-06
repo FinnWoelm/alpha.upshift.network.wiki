@@ -1,0 +1,9 @@
+* Facebook
+* Twitter
+* GooglePlus
+* Instagram
+* Pinterest
+* Ello
+* Diaspora
+* [Minds.com](https://www.minds.com/)
+  * http://www.independent.co.uk/life-style/gadgets-and-tech/news/super-private-social-network-launched-to-take-on-facebook-with-support-of-anonymous-10325307.html
