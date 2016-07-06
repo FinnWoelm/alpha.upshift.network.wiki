@@ -2,14 +2,27 @@
 
 I am doing a 154 day sprint. Each day, I will take at least one step towards the development of Upshift.Network. This page will be used to keep track
 
+###### Day 10 // Sun, June 6th, 2016
++ 
+
+###### Day 9 // Sat, June 6th, 2016
++ 
+
+###### Day 8 // Fri, June 6th, 2016
++ 
+
+###### Day 7 // Thu, June 6th, 2016
++ 
+
 ###### Day 6 // Wed, June 6th, 2016
 + 
 
 ###### Day 5 // Tue, June 5th, 2016
-+ 
++ Focus: Fall in love with the problem, not the solution
++ Long-Term Plan
 
 ###### Day 4 // Mon, June 4th, 2016
-+ 
++ Break
 
 ###### Day 3 // Sun, June 3rd, 2016
 + Continued on user profiles
