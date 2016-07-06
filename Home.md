@@ -1,10 +1,10 @@
 # Welcome to the Upshift.Network wiki!
 
-## Focus on the problems, not the solutions
+## Fall in love with the problems, not the solution
 
 [In-depth analysis of problems](https://github.com/UpshiftNetwork/upshift.network/wiki/In-Depth-Analysis-of-Problems)
 
-## It's all about the long-term vision
+## Always focus on the long-term vision
 
 [The vision](https://github.com/UpshiftNetwork/upshift.network/wiki/Vision)
 
