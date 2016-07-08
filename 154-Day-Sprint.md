@@ -2,20 +2,20 @@
 
 I am doing a 154 day sprint. Each day, I will take at least one step towards the development of Upshift.Network. This page will be used to keep track
 
-###### Day 10 // Sun, June 6th, 2016
+###### Day 10 // Sun, June 10th, 2016
 + 
 
-###### Day 9 // Sat, June 6th, 2016
+###### Day 9 // Sat, June 9th, 2016
 + 
 
-###### Day 8 // Fri, June 6th, 2016
-+ 
+###### Day 8 // Fri, June 8th, 2016
++ Break
 
-###### Day 7 // Thu, June 6th, 2016
-+ 
+###### Day 7 // Thu, June 7th, 2016
++ Break
 
 ###### Day 6 // Wed, June 6th, 2016
-+ 
++ [Started listing social networks (field analysis)](https://github.com/UpshiftNetwork/upshift.network/wiki/List-of-Social-Networks)
 
 ###### Day 5 // Tue, June 5th, 2016
 + Focus: Fall in love with the problem, not the solution
