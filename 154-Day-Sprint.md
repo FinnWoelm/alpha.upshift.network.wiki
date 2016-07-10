@@ -2,11 +2,21 @@
 
 I am doing a 154 day sprint. Each day, I will take at least one step towards the development of Upshift.Network. This page will be used to keep track
 
+###### Day 13 // Wed, June 13th, 2016
++
+
+###### Day 12 // Tue, June 12th, 2016
++
+
+###### Day 11 // Mon, June 11th, 2016
++
+
 ###### Day 10 // Sun, June 10th, 2016
-+ 
++ Begin designing mockup for vision and metrics
 
 ###### Day 9 // Sat, June 9th, 2016
-+ 
++ Research on facilitating collaboration: No conclusive results
++ Discovered UN project on global vision: http://www.myworld2015.org/
 
 ###### Day 8 // Fri, June 8th, 2016
 + Break
