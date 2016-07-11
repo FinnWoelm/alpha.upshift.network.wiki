@@ -1,10 +1,6 @@
 # Feature Spec: v1.0.0
 Version 1.0.0 will be a rudimentary, yet fully functional social network. In this document, the features of v1.0.0 are described in detail.
 
-## ToDo
-
-* Test read-based fan-out (pull-model) with ~ 1000 users
-
 ## Registration
 
 Registration will be open to the public. It will require a username, an email address, and a name. Upon registration, the user will be logged in right away.
