@@ -19,22 +19,46 @@ complex and related models.
 
 Every user will have a hash of their feed associated with their id.
 
-~~~ JSON
+We will use the `last_updated` variable to know when the user's feed was last
+cached and refreshed. When we fetch new posts, comments, and likes, we will know
+to search only for items that have been added since that time.
+
+~~~ json
 {
-  last_cached: 'time',
+  last_updated: 'time',
   posts: [
-    {post_id: '1',
+    {post_id: 1,
+      author: 14,
+      content: 'content of the post',
+      comments: [
+        {comment_id: 67,
+          author: 16
+          content: 'content of the comment',
+          likes: [
+            {user: 13},
+            {user: 15},
+            {...}
+          ],
+        },
+        {...}
+      ]
       likes: [
-        {user_1},
-        {user_2},
+        {user: 1},
+        {user: 2},
         {...}
       ]
     }
-
-
   ]
 }
 ~~~
+
+### Open Questions
+
+**Using browser cache instead of Redis**  
+Could we use the browser cache to store this data rather than Redis? This could
+be problematic with users who frequently clear their cache (and problematic for
+us since we'll have to fetch a fresh copy of the data each time), but it could
+allow us to avoid using Redis. Not using Redis means better server performance.
 
 ## PostgreSQL Table Joins
 
