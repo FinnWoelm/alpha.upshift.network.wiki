@@ -37,13 +37,13 @@ AOCs are organized by...
 
 Upshift Network provides a number of tools to empower AOCs to effectively self-organize. These tools are explained in detail on this page. Click on any tool to get started.
 
-| Democracy Tools |
-| --------------- |
-| 1. Vision |
-| 2. Ideation |
-| 3. Feedback |
+| Democracy Tools   |
+| ----------------- |
+| 1. Vision         |
+| 2. Ideation       |
+| 3. Feedback       |
 | 4. Implementation |
-| 5. Evaluation |
+| 5. Evaluation     |
 
 ## 1. Vision
 
@@ -62,3 +62,21 @@ Others can then see these visions and click the heart-button to express their ag
 
 **Visions are fractally integrative**  
 If an individual creates a vision for what they would like the world to look like, this vision becomes a vision not just for the world, but for the person's neighborhood, for their city, for their state, for their country, and for their continent.
+
+**Visions are measurable**  
+Each vision has a metric tied to it. These metrics are chosen from
+[5. Evaluation](#Evaluation).
+
+
+## 5. Evaluation
+
+See all data and metrics.
+
+### Crowdsource needed measurements
+
+Need a measurement that does not yet exist? Let the world know and someone might
+jump in and take care of it.
+
+### Brainstorm new measurements
+
+Not sure how to measure something? Let others help you brainstorm.
