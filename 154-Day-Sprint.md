@@ -9,7 +9,7 @@ I am doing a 154 day sprint. Each day, I will take at least one step towards the
 +
 
 ###### Day 11 // Mon, June 11th, 2016
-+
++ Digitized and reviewed notes and documents created so far
 
 ###### Day 10 // Sun, June 10th, 2016
 + Begin designing mockup for vision and metrics
@@ -36,7 +36,7 @@ I am doing a 154 day sprint. Each day, I will take at least one step towards the
 
 ###### Day 3 // Sun, June 3rd, 2016
 + Continued on user profiles
-  + Determined and implemented username specs. See: https://github.com/UpshiftNetwork/upshift.network/wiki/Model%3A-User#attributes
+  + Determined and implemented username specs. See: [Models > User > Attributes](https://github.com/UpshiftNetwork/upshift.network/wiki/Models#attributes)
 + Decided on [MaterializeCSS](http://materializecss.com/) as the SCSS framework.
 + Started outlining v1.0.0 specs. See: https://github.com/UpshiftNetwork/upshift.network/wiki/Feature-Spec:-v1.0.0
 
