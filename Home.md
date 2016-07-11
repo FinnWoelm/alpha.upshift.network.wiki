@@ -6,7 +6,7 @@
 
 ## Always focus on the long-term vision
 
-[The vision](https://github.com/UpshiftNetwork/upshift.network/wiki/Vision)
+[The Long Term Vision](https://github.com/UpshiftNetwork/upshift.network/wiki/Long-Term-Vision)
 
 ## Build prototype, collect feedback, and repeat...
 
