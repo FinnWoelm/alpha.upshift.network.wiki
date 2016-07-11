@@ -8,9 +8,9 @@ All regionally-bound, real-world communities are represented as **autonomously o
 These AOCs are arranged in a fractal structure, where the smallest AOC (a neighboorhood community) resembles in its feel and function the largest AOC (the world) as well as all AOCs in between. Furthermore, each AOC is one part of the next larger AOC and seamlessly integrates into one another
 
 > *A list of real world communities, arranged from largest to smallest:*
-> 
+>
 > | Real-World Communities |
-> --------------------------
+> | ---------------------- |
 > | World                  |
 > | Continent              |
 > | Country                |
@@ -19,9 +19,9 @@ These AOCs are arranged in a fractal structure, where the smallest AOC (a neighb
 > | Neighborhood           |
 >    
 
-**Fractally integrative AOCs** 
- 
-This principle of (fractally) integrative communities means, for example, that things happening on a state/regional level integrate into happenings on the country level: A vision for the world by a group of neighbors becomes both a vision for that neighborhood as well as for the world at large. 
+**Fractally integrative AOCs**
+
+This principle of (fractally) integrative communities means, for example, that things happening on a state/regional level integrate into happenings on the country level: A vision for the world by a group of neighbors becomes both a vision for that neighborhood as well as for the world at large.
 
 This has two key advantages:
 
@@ -38,7 +38,7 @@ AOCs are organized by...
 Upshift Network provides a number of tools to empower AOCs to effectively self-organize. These tools are explained in detail on this page. Click on any tool to get started.
 
 | Democracy Tools |
--------------------
+| --------------- |
 | 1. Vision |
 | 2. Ideation |
 | 3. Feedback |
