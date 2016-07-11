@@ -10,7 +10,7 @@
 
 ## Build prototype, collect feedback, and repeat...
 
-Path to Upshift.Network (coming soon)
+[Path to Upshift.Network](https://github.com/UpshiftNetwork/upshift.network/wiki/Path-to-Upshift.Network)
 
 [154 Day Sprint Daily Log](https://github.com/UpshiftNetwork/upshift.network/wiki/154-Day-Sprint)
 
