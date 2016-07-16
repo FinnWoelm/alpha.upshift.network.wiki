@@ -67,6 +67,14 @@ If an individual creates a vision for what they would like the world to look lik
 Each vision has a metric tied to it. These metrics are chosen from
 [5. Evaluation](#5-evaluation).
 
+**Visions have sub-visions**  
+Visions can have multiple sub-visions, and a vision can belong to multiple
+parents. For example, `achieve gender equality` has the sub-visions of
+`equal pay for women` and `equal parenting leave for fathers`.
+
+**Visions belong to categories**  
+Each visions belongs to one or multiple categories.
+
 
 ## 5. Evaluation
 
