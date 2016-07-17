@@ -21,6 +21,11 @@ Fancy big, bold buttons?
 Prefer a mono-color, minimalist design  
 Like it colorful and vibrant?
 
+### Aliases, Nicknames, and Superhero Identities welcome!
+
+We want you to use the identity that feels right for you. We will never ask for
+your ID or birth certificate.
+
 ## Collaboration
 
 ## Democracy
