@@ -59,7 +59,6 @@ On my profile, they can see... (check all that apply)
   - the day of my birth
   - the month of my birth
   - the year of my birth
-  -
 
 On my profile, they can do the following: (check all that apply)
   - send me a private message
