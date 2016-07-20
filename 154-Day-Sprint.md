@@ -15,16 +15,16 @@ I am doing a 154 day sprint. Each day, I will take at least one step towards the
 +
 
 ###### Day 20 // Wed, July 20th, 2016
-+
++ Add friendship feature
 
 ###### Day 19 // Tue, July 19th, 2016
-+
++ Add profile feature
 
 ###### Day 18 // Mon, July 18th, 2016
-+
++ Outline path to alpha and beta versions. See: [Path to Upshift.Network](https://github.com/UpshiftNetwork/upshift.network/wiki/Path-to-Upshift.Network)
 
 ###### Day 17 // Sun, July 17th, 2016
-+
++ Digitize community features
 
 ###### Day 16 // Sat, July 16th, 2016
 + New Goal: Start with the social network aspect (community). This is easy from
