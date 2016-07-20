@@ -3,13 +3,7 @@
 This file outlines the path to the completion of Upshift.Network.
 
 ## ToDo
-
-- [x] Set-up Travis CI to run automated tests
-- [x] Login & Logout Functionality
-- [ ] Set up deployment server
-- [ ] Create static homepage
 - [ ] Test read-based fan-out (pull-model) with ~ 1000 users
-- [ ] HTTPS encryption ([Let's Encrypt](http://letsencrypt.org/))
 - [ ] Add project to [MaterializeCSS showcase](http://materializecss.com/showcase.html)
 - [ ] Add support for Emojis (http://www.emoji-cheat-sheet.com/)
 
@@ -23,7 +17,7 @@ This file outlines the path to the completion of Upshift.Network.
 
 |   July  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | ------- | ------ | ------- | --------- | -------- | ------ | -------- | ------ |
-| 18 - 24 |        |         |           |          |        | Break    |        |
+| 18 - 24 | Write spec |         |           | Break |        | Break    |        |
 | 25 - 31 |        |         | :rocket: v0.3  | Break |  Break | Break    | Break  |
 
 | August  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
@@ -36,6 +30,39 @@ This file outlines the path to the completion of Upshift.Network.
 
 ## Milestones
 
-### v0.3
+### alpha (v1.0)
 
-### v1.0
+**Progress:** :white_check_mark::x::x::x::x::x::x::x::x::x: (15% | 4/26)  
+**Deadline:** Wednesday, July 27, 2016
+
+- **Features** (3/13)
+  - [x] Log in & log out
+  - [ ] Reset password
+  - [ ] Register
+  - [ ] Write posts
+  - [ ] Write comments
+  - [ ] Like posts / comments
+  - [x] Create friendship with user
+  - [ ] Send private message to user
+  - [ ] Feed
+  - [ ] Notifications
+  - [x] User profile
+  - [ ] Set profile visibility
+  - [ ] View & delete any personal data
+- **Design** (0/9)
+  - [ ] User profile
+  - [ ] Settings page (privacy options, password)
+  - [ ] Feed
+  - [ ] Home page
+  - [ ] Sign up, log in, reset password
+  - [ ] Private messaging
+  - [ ] Welcome email
+  - [ ] Recover password email
+  - [ ] Delete account email
+- **Other** (1/4)
+  - [x] Set-up Travis CI to run automated tests
+  - [ ] Set up server
+  - [ ] Set up email (Mailjet, Sendgrid, ...)
+  - [ ] HTTPS encryption ([Let's Encrypt](http://letsencrypt.org/))
+
+### beta (v2.0)
