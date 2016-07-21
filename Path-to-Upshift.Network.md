@@ -32,17 +32,17 @@ This file outlines the path to the completion of Upshift.Network.
 
 ### alpha (v1.0)
 
-**Progress:** :white_check_mark::x::x::x::x::x::x::x::x::x: (14% | 4/27)  
+**Progress:** :white_check_mark::x::x::x::x::x::x::x::x::x: (18% | 5/27)  
 **Deadline:** Wednesday, July 27, 2016
 
-- **Features** (3/14)
+- **Features** (4/14)
   - [x] Log in & log out
   - [ ] Reset password
   - [ ] Register
-  - [ ] Write posts
+  - [x] Write posts (3.5h)
   - [ ] Write comments
   - [ ] Like posts / comments
-  - [x] Create friendship with user
+  - [x] Create friendship with user (7h)
   - [ ] Send private message to user
   - [ ] Feed
   - [ ] Notifications
