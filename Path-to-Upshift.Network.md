@@ -17,7 +17,7 @@ This file outlines the path to the completion of Upshift.Network.
 
 |   July  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | ------- | ------ | ------- | --------- | -------- | ------ | -------- | ------ |
-| 18 - 24 | Write spec | User profiles | Frieendships | Post, comment, like | Private messages| Feed, Search, Account management | Design |
+| 18 - 24 | Write spec | User profiles | Friendships | Post, comment, like | Private messages| Feed, Search, Account management | Design |
 | 25 - 31 | Design | Break | Break |  Break | Design | :rocket: alpha  | Break  |
 
 | August  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
