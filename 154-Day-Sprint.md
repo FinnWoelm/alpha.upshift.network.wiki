@@ -12,7 +12,8 @@ I am doing a 154 day sprint. Each day, I will take at least one step towards the
 +
 
 ###### Day 21 // Thu, July 21st, 2016
-+
++ Add post feature
++ Begin commenting feature
 
 ###### Day 20 // Wed, July 20th, 2016
 + Add friendship feature
