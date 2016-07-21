@@ -40,7 +40,7 @@ This file outlines the path to the completion of Upshift.Network.
   - [ ] Reset password
   - [ ] Register
   - [x] Write posts (3.5h)
-  - [ ] Write comments
+  - [ ] Write comments (1h)
   - [ ] Like posts / comments
   - [x] Create friendship with user (7h)
   - [ ] Send private message to user
