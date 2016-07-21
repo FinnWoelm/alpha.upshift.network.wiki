@@ -17,14 +17,14 @@ This file outlines the path to the completion of Upshift.Network.
 
 |   July  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | ------- | ------ | ------- | --------- | -------- | ------ | -------- | ------ |
-| 18 - 24 | Write spec |         |           | Break |        | Break    |        |
-| 25 - 31 |        |         | :rocket: v0.3  | Break |  Break | Break    | Break  |
+| 18 - 24 | Write spec | User profiles | Frieendships | Post, comment, like | Private messages| Feed, Search, Account management | Design |
+| 25 - 31 | Design | Break | Break |  Break | Design | :rocket: alpha  | Break  |
 
 | August  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | ------- | ------ | ------- | --------- | -------- | ------ | -------- | ------ |
 | 01 - 07 |        |         |           |          |        |    |        |
 | 08 - 14 |        |         |   |       |        |          |        |     
-| 15 - 21 | :rocket: v1.0 | Break | Break | :gift_heart: Dad | Break | Break | Break |
+| 15 - 21 | :rocket: beta | Break | Break | :gift_heart: Dad | Break | Break | Break |
 | 22 - 28 | Break | Break | :question: | :question: |:question: | :question: | :question: |
 | 29 - 31 | :question: | :question: | :question: | :x::x::x: | :x::x::x: | :x::x::x: | :x::x::x:  |
 
