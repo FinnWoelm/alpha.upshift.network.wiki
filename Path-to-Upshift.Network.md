@@ -32,10 +32,10 @@ This file outlines the path to the completion of Upshift.Network.
 
 ### alpha (v1.0)
 
-**Progress:** :white_check_mark::x::x::x::x::x::x::x::x::x: (15% | 4/26)  
+**Progress:** :white_check_mark::x::x::x::x::x::x::x::x::x: (14% | 4/27)  
 **Deadline:** Wednesday, July 27, 2016
 
-- **Features** (3/13)
+- **Features** (3/14)
   - [x] Log in & log out
   - [ ] Reset password
   - [ ] Register
@@ -49,6 +49,7 @@ This file outlines the path to the completion of Upshift.Network.
   - [x] User profile
   - [ ] Set profile visibility
   - [ ] View & delete any personal data
+  - [ ] Search for users by username and name
 - **Design** (0/9)
   - [ ] User profile
   - [ ] Settings page (privacy options, password)
