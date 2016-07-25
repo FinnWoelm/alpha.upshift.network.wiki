@@ -6,7 +6,6 @@ This file outlines the path to the completion of Upshift.Network.
 - [ ] Test read-based fan-out (pull-model) with ~ 1000 users
 - [ ] Add project to [MaterializeCSS showcase](http://materializecss.com/showcase.html)
 - [ ] Add support for Emojis (http://www.emoji-cheat-sheet.com/)
-- [ ] Likes must be unique!
 
 ## Calendar
 
@@ -18,8 +17,8 @@ This file outlines the path to the completion of Upshift.Network.
 
 |   July  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | ------- | ------ | ------- | --------- | -------- | ------ | -------- | ------ |
-| 18 - 24 | Write spec | User profiles | Friendships | Post, Comment | Comment, Like | Private messages, Feed, Search, Account management | Design |
-| 25 - 31 | Design | Break | Break |  Break | Design | :rocket: alpha  | Break  |
+| 18 - 24 | Write spec | User profiles | Friendships | Post, Comment | Comment, Like | Private messages | Private messages |
+| 25 - 31 | Private messages | Private messages, Search, Feed | Account Management, Registration, Emails |  Design | :rocket: alpha | Break | Break  |
 
 | August  | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | ------- | ------ | ------- | --------- | -------- | ------ | -------- | ------ |
@@ -44,7 +43,7 @@ This file outlines the path to the completion of Upshift.Network.
   - [x] Write comments (3h)
   - [x] Like posts / comments (6h)
   - [x] Create friendship with user (7h)
-  - [ ] Send private message to user
+  - [ ] Send private message to user (way too long - 20h+)
   - [ ] Feed
   - [ ] Notifications
   - [x] User profile
