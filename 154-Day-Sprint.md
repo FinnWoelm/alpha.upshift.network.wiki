@@ -2,6 +2,25 @@
 
 I am doing a 154 day sprint. Each day, I will take at least one step towards the development of Upshift.Network. This page will be used to keep track
 
+###### Day 30 // Sat, July 30th, 2016
++ Worked on private messaging feature: set conversations as read, display error
+messages, merging
+
+###### Day 29 // Fri, July 29th, 2016
++ Worked on private messaging feature: refactor code, add specs
+
+###### Day 28 // Thu, July 28th, 2016
++ Worked on private messaging feature: clean up, undo some changes
+
+###### Day 27 // Wed, July 27th, 2016
++ Worked on private messaging feature: private messages are shown in
+conversations, private messages can be sent between users
+
+###### Day 26 // Tue, July 26th, 2016
++ Worked on private messaging feature: empty conversations are auto-deleted,
+new messages automatically create new conversations, performance improvements,
+validations
+
 ###### Day 25 // Mon, July 25th, 2016
 + Did first set of PostgreSQL exercises from https://pgexercises.com/
 + Worked on private messaging feature: Implemented unread messages counter
