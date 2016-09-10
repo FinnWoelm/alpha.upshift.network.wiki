@@ -2,6 +2,36 @@
 
 I am doing a 154 day sprint. Each day, I will take at least one step towards the development of Upshift.Network. This page will be used to keep track
 
+###### Day 71 // Fri, September 9th, 2016
++ Version 0.2.0
++ Add feed feature
++ Bug fix: Comments were not being added to the correct post
+
+...
+
+
+###### Day 66 // Sun, September 4th, 2016
++ Finished refactoring of models
+
+...
+
+###### Day 35 // Thu, August 4th, 2016
++ Started Codeschool's RSpec course
+
+###### Day 34 // Wed, August 3rd, 2016
++ Split up scopes (went away from default_scope)
++ Continued with Bullet N+1 query detection
+
+###### Day 33 // Tue, August 2nd, 2016
++ Designed home page (using fwoelm.github.io mockup functionality)
+
+###### Day 32 // Mon, August 1st, 2016
++ Designed home page
+
+###### Day 31 // Sun, July 31st, 2016
++ Started feed
++ Designed posts, comments, and messaging
+
 ###### Day 30 // Sat, July 30th, 2016
 + Worked on private messaging feature: set conversations as read, display error
 messages, merging
