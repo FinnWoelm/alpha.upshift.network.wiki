@@ -5,6 +5,7 @@
 1. Fork the Upshift.Network repository
 1. _Optional: Rename the forked repository according to your taste_
 1. Clone the forked repository to your computer
+1. Run `git remote add upstream git@github.com:UpshiftNetwork/upshift.network.git`, so that you can fetch the latest updates to Upshift Network by running `git fetch`
 
 # Setting Up Upshift Network
 
