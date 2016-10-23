@@ -56,6 +56,35 @@
   ~~~
 1. _Optional: Set up branch protection for `master` and `development`_
 
+# Setting up your VPS
+
+1. Create a 512MB VPS on DigitalOcean
+1. Log in to your new machine
+1. Add user deploy:  
+`adduser deploy`
+1. Add user deploy to sudo group:  
+`gpasswd -a deploy sudo`
+1. Choose a secure password and store savely
+1. Disable root login:
+
+  ~~~
+  sudo nano /etc/ssh/sshd_config
+  # change from yes to no
+  PermitRootLogin no
+  ~~~
+1. Create a local SSH key:  
+`ssh-keygen`
+1. Copy the SSH key to the server:  
+`ssh-copy-id deploy@SERVER_IP_ADDRESS`
+1. Disable password-based logins for deploy:
+
+  ~~~
+  sudo nano /etc/ssh/sshd_config
+  # change from yes to no
+  PasswordAuthentication no
+  ~~~
+1. [Follow the instructions about deploying Rails on DigitalOcean](https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma)
+
 # Deploying Upshift Network
 
 
