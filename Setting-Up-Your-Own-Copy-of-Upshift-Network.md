@@ -83,6 +83,8 @@
   # change from yes to no
   PasswordAuthentication no
   ~~~
+1. Restart SSH Service:  
+`sudo service ssh restart`
 1. [Follow the instructions about deploying Rails on DigitalOcean](https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma)
 
 # Deploying Upshift Network
