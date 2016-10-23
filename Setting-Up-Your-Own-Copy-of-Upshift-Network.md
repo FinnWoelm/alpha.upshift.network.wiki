@@ -9,8 +9,8 @@
 1. Clone the forked repository to your computer
 1. Add the upstream remote:  
 `git remote add upstream git@github.com:UpshiftNetwork/upshift.network.git`
-1. Track only the master branch:  
-`git remote set-branches upstream master`
+1. Track only the master and development branch:  
+`git remote set-branches upstream master development`
 
 **Using Git:** (necessary when you already have a forked copy in a repo)
 
