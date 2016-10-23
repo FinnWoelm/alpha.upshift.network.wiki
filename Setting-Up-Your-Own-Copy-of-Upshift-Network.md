@@ -35,6 +35,7 @@
 
 # Setting Up Upshift Network
 
+1. Run `bundle install`
 1. Set up environment variables in `config/application.yml`
 1. Set the appropriate settings in `config/database.yml`
 1. Run `rake db:setup`
