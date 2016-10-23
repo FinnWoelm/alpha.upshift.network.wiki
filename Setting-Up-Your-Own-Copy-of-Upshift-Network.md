@@ -87,8 +87,49 @@
 1. Restart SSH Service:  
 `sudo service ssh restart`
 1. [Follow the instructions about deploying Rails on DigitalOcean](https://www.digitalocean.com/community/tutorials/deploying-a-rails-app-on-ubuntu-14-04-with-capistrano-nginx-and-puma)
+1. Create the production database:  
+
+  ~~~
+  sudo su postgres
+  psql
+  CREATE DATABASE %%DB_NAME%%;
+  \qexi
+  ~~~
+
+1. Install NodeJS on VPS:  
+`sudo apt-get install nodejs`
+1. Change PostgreSQL authentication method:  
+
+  ~~~
+  sudo nano /etc/postgresql/9.5/main/pg_hba.conf
+  # change from 'trust' to 'md5'
+  # "local" is for Unix domain socket connections only
+  local   all             all                                     md5
+  sudo service postgresql restart
+  ~~~
 
 # Deploying Upshift Network
+
+1. Run the prepare for deploy script:
+
+  ~~~
+  chmod +x init/prepare-for-deploy.sh
+  init/prepare-for-deploy.sh
+  ~~~
+1. Run the deploy script:
+
+  ~~~
+  bundle exec cap production setup
+  cap production deploy:initial
+  ~~~
+
+1. And on your server:
+
+  ~~~
+  sudo rm /etc/nginx/sites-enabled/default
+  sudo ln -nfs "/home/deploy/apps/%%APP_NAME%%/current/config/nginx.conf" "/etc/nginx/sites-enabled/%%APP_NAME%%"
+  sudo service nginx restart
+  ~~~
 
 
 # Fetching Updates
