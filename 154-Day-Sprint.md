@@ -1,4 +1,6 @@
-## 154 Day Sprint
+# Past Sprints
+
+## 154 Day Sprint (July 1st - September 9th)
 
 I am doing a 154 day sprint. Each day, I will take at least one step towards the development of Upshift.Network. This page will be used to keep track
 

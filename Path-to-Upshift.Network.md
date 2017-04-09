@@ -12,10 +12,11 @@ This file outlines the path to the completion of Upshift.Network.
 
 ### alpha (v1.0)
 
-**Progress:** :white_check_mark::white_check_mark::white_check_mark::white_check_mark::x::x::x::x::x::x: (40% | 11/27)
+**Progress:** :white_check_mark::white_check_mark::white_check_mark::white_check_mark::x::x::x::x::x::x: (44% | 12/27)
 
 **Deadline:**  
-Sunday, September 11, 2016  
+Tuesday, June 20, 2017  
+~~Sunday, September 11, 2016~~  
 ~~Tuesday, August 2, 2016~~  
 ~~Wednesday, July 27, 2016~~
 
@@ -34,13 +35,13 @@ Sunday, September 11, 2016
   - [ ] Set profile visibility
   - [ ] View & delete any personal data
   - [ ] Search for users by username and name
-- **Design** (0/9)
+- **Design** (1/9)
   - [ ] User profile
   - [ ] Settings page (privacy options, password)
   - [ ] Feed
   - [ ] Home page
   - [ ] Sign up, log in, reset password
-  - [ ] Private messaging
+  - [x] Private messaging
   - [ ] Welcome email
   - [ ] Recover password email
   - [ ] Delete account email

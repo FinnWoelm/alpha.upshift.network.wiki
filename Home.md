@@ -12,6 +12,6 @@
 
 [Path to Upshift.Network](https://github.com/UpshiftNetwork/upshift.network/wiki/Path-to-Upshift.Network)
 
-[154 Day Sprint Daily Log](https://github.com/UpshiftNetwork/upshift.network/wiki/154-Day-Sprint)
+[Sprint Daily Log](https://github.com/UpshiftNetwork/upshift.network/wiki/Sprint)
 
 [Feature Spec: v1.0.0](https://github.com/UpshiftNetwork/upshift.network/wiki/Feature-Spec:-v1.0.0)
